@@ -113,6 +113,14 @@
   ],
   "blog_posts": [
     {
+      "title": "Germany Scholarships for Pakistani Students 2025",
+      "category": "Study Abroad",
+      "content": "",
+      "excerpt": "...",
+      "date": "14/12/2026",
+      "readTime": "3 min"
+    },
+    {
       "title": "Poland Student Visa Guide for Pakistanis",
       "category": "Study Abroad",
       "content": "<p>Are you a Pakistani student dreaming of pursuing higher education in Europe? Poland has emerged as a popular and affordable destination, offering quality education and a vibrant cultural experience. Trio Nexus Pakistan is here to guide you through the exciting journey of obtaining your Polish student visa.</p>\n\n<h3>Why Choose Poland for Your Studies?</h3>\n<p>Poland boasts a rich academic history and a growing number of internationally recognized universities. From cutting-edge STEM programs to diverse humanities and business courses, Polish institutions cater to a wide range of academic interests. The cost of living and tuition fees are significantly lower compared to many Western European countries, making it an attractive option for Pakistani students seeking value for their investment. Furthermore, Poland's central European location provides easy access to explore other Schengen countries, enriching your travel and cultural experiences.</p>\n\n<h3>The Polish Student Visa Application Process for Pakistanis</h3>\n<p>Navigating the visa application can seem daunting, but with the right information, it's manageable. Here's a simplified overview:</p>\n<ul>\n<li><strong>University Admission:</strong> The first crucial step is securing an admission offer from a recognized Polish university.</li>\n<li><strong>Gathering Documents:</strong> This typically includes your passport, academic transcripts, proof of financial means, health insurance, and a motivation letter.</li>\n<li><strong>Visa Application Form:</strong> Complete the official visa application form accurately.</li>\n<li><strong>Embassy Appointment:</strong> Schedule an appointment at the Polish Embassy or Consulate in Pakistan.</li>\n<li><strong>Interview:</strong> Be prepared for a visa interview where you'll need to demonstrate your genuine intent to study in Poland and your ability to finance your stay.</li>\n</ul>\n\n<h3>Trio Nexus Pakistan: Your Partner in Success</h3>\n<p>At Trio Nexus Pakistan, we understand the aspirations of Pakistani students. Our expert counselors are dedicated to providing personalized guidance throughout the entire process. From selecting the right university and program to meticulously preparing your visa application and interview, we ensure a smooth and stress-free experience.</p>\n\n<h3>Ready to Embark on Your Polish Adventure?</h3>\n<p>Don't let visa complexities hold you back. Contact Trio Nexus Pakistan today for a free consultation and let us help you turn your Polish study dreams into reality!</p>",
@@ -343,17 +351,9 @@
       "excerpt": " Navigating the complexities of HR payroll management in Pakistan can be a significant undertaking for businesses of all sizes. Ensuring accurate, tim...",
       "date": "03/09/2026",
       "readTime": "3 min"
-    },
-    {
-      "title": "Germany Scholarships for Pakistani Students 2025",
-      "category": "Study Abroad",
-      "content": "",
-      "excerpt": "...",
-      "date": "31/08/2026",
-      "readTime": "3 min"
     }
   ],
-  "runs": 52,
+  "runs": 53,
   "desc_law": "<p>Trio Law Consultants is your trusted partner for navigating the complexities of <a href=\"[your_website_link]/legal-consultancy-pakistan\">legal consultancy in Pakistan</a>. We specialize in <a href=\"[your_website_link]/corporate-law-pakistan\">corporate law in Pakistan</a>, offering strategic guidance for business establishment, compliance, and governance.</p>\n<p>Our expertise extends to <a href=\"[your_website_link]/contract-law-pakistan\">contract law in Pakistan</a>, ensuring your agreements are robust and enforceable, and to effective <a href=\"[your_website_link]/dispute-resolution-pakistan\">dispute resolution in Pakistan</a>, safeguarding your interests.</p>",
   "title_law": "Trio Law Consultants",
   "updated_law": "11-Dec-2026",
@@ -364,7 +364,6 @@
   "title_hr": "Trio HR Services",
   "updated_hr": "11-Dec-2026",
   "used_topics": [
-    "Germany Scholarships for Pakistani Students 2025",
     "HR Payroll Management Best Practices Pakistan",
     "Contract Drafting Essentials for Pakistani Businesses",
     "Poland Student Visa Guide for Pakistanis",
@@ -393,7 +392,8 @@
     "Poland Student Visa Guide for Pakistanis",
     "Germany Scholarships for Pakistani Students 2025",
     "Corporate Law Services in Lahore 2025",
-    "Poland Student Visa Guide for Pakistanis"
+    "Poland Student Visa Guide for Pakistanis",
+    "Germany Scholarships for Pakistani Students 2025"
   ],
-  "lastRun": "2026-12-11T02:17:10.899Z"
+  "lastRun": "2026-12-14T20:16:25.382Z"
 }
